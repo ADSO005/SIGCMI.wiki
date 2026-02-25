@@ -1,4 +1,4 @@
-## 📌 Equipo de Desarrollo
+## 📌 Development Team
 
 |Name                 |Email                          |Number Phone |Roles      |
 |---------------------|-------------------------------|-------------|-----------|

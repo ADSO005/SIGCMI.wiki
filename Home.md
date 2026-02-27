@@ -3,7 +3,7 @@
 <!--StartFragment--><h1 data-start="227" data-end="240">🏥 SIGCMI</h1>
 <h1 data-start="241" data-end="302">Integrated Smart Medical Appointment Management System</h1>
 <hr data-start="304" data-end="307">
-<h2 data-start="309" data-end="330">📌 1. Introduction</h2>
+<h2 data-start="309" data-end="330">📌Introduction</h2>
 <p data-start="332" data-end="429">SIGCMI is a web/mobile platform with WhatsApp integration for the comprehensive management of medical appointments in healthcare facilities.</p>
 <p data-start="431" data-end="450">The system allows for:</p>
 <ul data-start="452" data-end="732">

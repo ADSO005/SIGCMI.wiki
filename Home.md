@@ -1,38 +1,98 @@
-<html>
-<body>
-<!--StartFragment--><h1 data-start="227" data-end="240">🏥 SIGCMI</h1>
-<h1 data-start="241" data-end="302">Integrated Smart Medical Appointment Management System</h1>
-<hr data-start="304" data-end="307">
-<h2 data-start="309" data-end="330">📌Introduction</h2>
-<p data-start="332" data-end="429">SIGCMI is a web/mobile platform with WhatsApp integration for the comprehensive management of medical appointments in healthcare facilities.</p>
-<p data-start="431" data-end="450">The system allows for:</p>
-<ul data-start="452" data-end="732">
-<li data-start="452" data-end="475">
-<p data-start="454" data-end="475">Patient registration</p>
-</li>
-<li data-start="476" data-end="496">
-<p data-start="478" data-end="496">Physician management</p>
-</li>
-<li data-start="497" data-end="531">
-<p data-start="499" data-end="531">Specialty management</p>
-</li>
-<li data-start="532" data-end="578">
-<p data-start="534" data-end="578">Medical scheduling with availability by time slot</p>
-</li>
-<li data-start="579" data-end="597">
-<p data-start="581" data-end="597">Appointment booking</p>
-</li>
-<li data-start="598" data-end="628">
-<p data-start="600" data-end="628">Cancellation and rescheduling</p>
-</li>
-<li data-start="629" data-end="655">
-<p data-start="631" data-end="655">Basic medical record</p>
-</li>
-<li data-start="656" data-end="691">
-<p data-start="658" data-end="691">Administrative dashboard with metrics</p>
-</li>
-<li data-start="692" data-end="732">
-<p data-start="694" data-end="732">Automatic notifications</p>
-</li>
-</ul>
+# 🏥 SIGCMI
+## Integrated Medical Appointment Management System
 
+---
+
+## 📌 System Description
+
+SIGCMI is a web-based system designed to efficiently manage medical appointments, enabling interaction between patients, physicians, and administrators.
+
+The system facilitates user registration, authentication, appointment scheduling, management of medical specialties, and general system administration.
+
+---
+
+## 🎯 General Objective
+
+To develop a robust and scalable web-based system that allows for the efficient management of medical appointments, optimizing interaction between patients, physicians, and administrators through an organized architecture and best practices in software development.
+
+---
+
+## 📍 Scope
+
+The system will allow:
+
+- User registration and login.
+
+- Role management (Patient, Physician, Administrator).
+
+- Scheduling and cancellation of medical appointments.
+
+- Viewing of appointment history.
+
+- Management of users and medical specialties.
+
+- Implementation using a 3-tier architecture.
+
+- Complete documentation using UML and ER diagrams.
+
+---
+
+## 💻 Technologies Used
+
+**Frontend:** 
+- (React / Angular)
+
+**Backend:** 
+- REST API (Node.js / Python)
+
+**Database:** 
+- PostgreSQL
+
+**Tools:** 
+- Git & GitHub 
+- Figma 
+- GitHub Projects 
+- Scrum Methodology
+
+---
+
+## 🧠 Development Methodology
+
+The project is developed using the **Scrum** methodology, organizing the work into Sprints:
+
+- 🟢 Sprint 0 – Design and Modeling
+- 🔐 Sprint 1 – Authentication
+- 📅 Sprint 2 – Appointment Management
+
+Git Flow is used for version control and Pull Requests with mandatory review.
+
+---
+
+## 👥 Members and Roles
+
+## 📌 Development Team
+
+|Name |Email |Number Phone |Roles |
+|---------------------|----------------------------|-------------|-----------|
+|Juan Esteban Montoya |montoyajuanes11@gmail.com |3137498332 |Full-stack |
+|Santiago Galindo |hernnadezsantiago.00@gmail.com |3105212658 |Front-end |
+|Cristians Marmolejo |CFMR25886781@soy.sena.edu.co |3046184021 |Back-end |
+|Karen Yulieth Herrera|herrerayulieth254@gmail.com |3132369317 |Analyst |
+|Karen Daniela Tamayo |kdaniela0731@gmail.com |3174035244 |Full-stack |
+
+---
+
+## 🔗 Important Links
+
+- 📂 <a href="https://github.com/ADSO005/SIGCMI">Repository</a>
+
+- 🎨 Figma:
+(nothing link)
+
+- 📊<a href="https://github.com/orgs/ADSO005/projects/4">Project Board</a> 
+
+---
+
+## 📌 Project Status
+
+In the design and modeling phase (Sprint 0).

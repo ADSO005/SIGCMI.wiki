@@ -70,8 +70,6 @@ Git Flow is used for version control and Pull Requests with mandatory review.
 
 ## 👥 Members and Roles
 
-## 📌 Development Team
-
 |Name |Email |Number Phone |Roles |
 |---------------------|----------------------------|-------------|-----------|
 |Juan Esteban Montoya |montoyajuanes11@gmail.com |3137498332 |Full-stack |

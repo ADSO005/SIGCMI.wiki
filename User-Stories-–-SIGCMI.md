@@ -1,4 +1,4 @@
-# 📘 User Stories – SIGCMI
+# 📘 Detailed user stories
 
 #UH-01 Patient Registration
 ---

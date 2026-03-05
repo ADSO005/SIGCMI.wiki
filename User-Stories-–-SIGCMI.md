@@ -1,5 +1,3 @@
-# 📘 Detailed user stories
-
 #UH-01 Patient Registration
 ---
 #UH-02 Physician Registration

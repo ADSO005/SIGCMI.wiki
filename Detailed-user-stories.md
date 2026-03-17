@@ -33,8 +33,37 @@
 | Comprobable | Se valida mediante pruebas en las que un administrador registra a un médico y el médico puede iniciar sesión. | QA / Tester |
 ---
 # UH-03 Secure Login
+| HU003 | Inicio de Sesión Seguro | Responsable |
+|------|-------------------------|-------------|
+| Elemento | Historia de Usuario: Como usuario del sistema quiero iniciar sesión de forma segura para acceder a mi cuenta y utilizar las funcionalidades de la plataforma. | Product Owner |
+| Usuario | Administrador / Médico / Paciente | Analista de Requerimientos |
+| Criterios de Aceptación | El sistema debe permitir ingresar correo y contraseña. El sistema debe validar las credenciales antes de permitir el acceso. Si los datos son incorrectos, debe mostrar un mensaje de error. | QA / Tester |
+| Prototipo | Formulario con campos: correo electrónico, contraseña y botón **Iniciar Sesión**. También opción de **recuperar contraseña**. | Diseñador UX/UI |
+| Notas Técnicas | Implementar autenticación segura, cifrado de contraseñas, validación de credenciales en base de datos y control de acceso según el tipo de usuario. | Desarrollador Backend |
+| Criterio | La historia debe cumplir con el modelo INVEST. | Product Owner |
+| Independiente | Puede desarrollarse sin depender de otras historias de usuario. | Equipo Scrum |
+| Negociable | El método de autenticación puede modificarse según las necesidades del sistema. | Product Owner |
+| Valiosa | Permite a los usuarios acceder al sistema de forma segura. | Cliente / Usuario |
+| Estimable | El equipo puede estimar el tiempo necesario para su desarrollo. | Scrum Master |
+| Pequeña | La funcionalidad se limita al proceso de autenticación del usuario. | Equipo de Desarrollo |
+| Comprobable | Se puede verificar mediante pruebas de inicio de sesión correcto e incorrecto. | QA / Tester |
 ---
 # UH-04 Availability Management
+
+| HU004 | Gestión de Disponibilidad de Médicos | Responsable |
+|------|---------------------------------------|-------------|
+| Elemento | Historia de Usuario: Como médico quiero gestionar mi disponibilidad en el sistema para que los pacientes puedan agendar citas en los horarios disponibles. | Product Owner |
+| Usuario | Médico | Analista de Requerimientos |
+| Criterios de Aceptación | El sistema debe permitir al médico agregar, modificar y eliminar horarios disponibles. El sistema debe mostrar esos horarios para que puedan ser usados en la programación de citas. | QA / Tester |
+| Prototipo | Panel donde el médico pueda seleccionar días, horas disponibles y guardar su disponibilidad en el sistema. | Diseñador UX/UI |
+| Notas Técnicas | Implementar módulo de calendario, almacenamiento de horarios en base de datos y validación para evitar horarios duplicados. | Desarrollador Backend |
+| Criterio | La historia debe cumplir con el modelo INVEST. | Product Owner |
+| Independiente | Puede desarrollarse sin depender de otras historias de usuario. | Equipo Scrum |
+| Negociable | Los métodos de gestión de horarios pueden ajustarse según necesidades del sistema. | Product Owner |
+| Valiosa | Permite organizar los horarios de los médicos y facilitar la programación de citas. | Paciente |
+| Estimable | El equipo puede estimar el esfuerzo de desarrollo. | Scrum Master |
+| Pequeña | La funcionalidad se limita a la gestión de horarios disponibles del médico. | Equipo de Desarrollo |
+| Comprobable | Se puede verificar agregando, modificando y eliminando horarios disponibles en el sistema. | QA / Tester |
 ---
 # UH-05 Schedule Appointment
 ---

@@ -67,8 +67,40 @@
 ---
 # UH-05 Schedule Appointment
 
+| HU005 | Agendar Cita Médica | Responsable |
+|------|---------------------|-------------|
+| Elemento | Historia de Usuario: Como paciente quiero agendar una cita médica con un doctor disponible para recibir atención médica en una fecha y hora específica. | Product Owner |
+| Usuario | Paciente | Analista de Requerimientos |
+| Criterios de Aceptación | El sistema debe permitir al paciente seleccionar un médico, ver los horarios disponibles y confirmar la cita médica. El sistema debe registrar la cita en la base de datos. | QA / Tester |
+| Prototipo | Interfaz donde el paciente pueda seleccionar médico, fecha, hora disponible y confirmar la cita mediante un botón **Agendar Cita**. | Diseñador UX/UI |
+| Notas Técnicas | Implementar calendario de citas, conexión con la disponibilidad del médico y almacenamiento de citas en la base de datos. | Desarrollador Backend |
+| Criterio | La historia debe cumplir con el modelo INVEST. | Product Owner |
+| Independiente | Puede desarrollarse sin depender de otras historias de usuario. | Equipo Scrum |
+| Negociable | El proceso de agendamiento puede ajustarse según necesidades del sistema. | Product Owner |
+| Valiosa | Permite a los pacientes reservar citas médicas de manera organizada. | Cliente / Usuario |
+| Estimable | El equipo puede estimar el esfuerzo necesario para su desarrollo. | Scrum Master |
+| Pequeña | La funcionalidad se limita al proceso de agendamiento de citas médicas. | Equipo de Desarrollo |
+| Comprobable | Se puede verificar realizando pruebas donde un paciente agenda una cita correctamente en el sistema. | QA / Tester |
+
 ---
 # UH-06 Cancel Appointment
+
+
+| HU006 | Cancelar Cita Médica | Responsable |
+|------|----------------------|-------------|
+| Elemento | Historia de Usuario: Como paciente quiero cancelar una cita médica programada para liberar el horario en caso de que no pueda asistir. | Product Owner |
+| Usuario | Paciente | Analista de Requerimientos |
+| Criterios de Aceptación | El sistema debe permitir al paciente visualizar sus citas programadas y cancelar una cita antes de la fecha establecida. El sistema debe actualizar la disponibilidad del médico. | QA / Tester |
+| Prototipo | Interfaz donde el paciente pueda ver sus citas programadas y seleccionar la opción **Cancelar Cita**. | Diseñador UX/UI |
+| Notas Técnicas | Actualizar la base de datos al cancelar la cita y liberar el horario correspondiente del médico en el sistema. | Desarrollador Backend |
+| Criterio | La historia debe cumplir con el modelo INVEST. | Product Owner |
+| Independiente | Puede desarrollarse sin depender de otras funcionalidades del sistema. | Equipo Scrum |
+| Negociable | Las reglas de cancelación pueden cambiar según las políticas del sistema. | Product Owner |
+| Valiosa | Permite al paciente gestionar sus citas y liberar espacios disponibles. | Cliente / Usuario |
+| Estimable | El equipo puede estimar el esfuerzo necesario para su desarrollo. | Scrum Master |
+| Pequeña | La funcionalidad se limita a cancelar citas programadas en el sistema. | Equipo de Desarrollo |
+| Comprobable | Se puede verificar mediante pruebas donde un paciente cancela una cita y el sistema actualiza la disponibilidad. | QA / Tester |
+
 ---
 # UH-07 Reschedule Appointment
 ---

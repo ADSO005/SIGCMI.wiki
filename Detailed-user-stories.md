@@ -90,7 +90,7 @@
 |------|----------------------|-------------|
 | Elemento | Historia de Usuario: Como paciente quiero cancelar una cita médica programada para liberar el horario en caso de que no pueda asistir. | Product Owner |
 | Usuario | Paciente | Analista de Requerimientos |
-| Criterios de Aceptación | El sistema debe permitir al paciente visualizar sus citas programadas y cancelar una cita antes de la fecha establecida. El sistema debe actualizar la disponibilidad del médico. | QA / Tester |
+| Criterios de Aceptación | El sistema debe permitir al paciente visualizar sus citas programadas y cancelar una cita antes de la fecha establecida. El sistema debe actualizar la disponibilidad del médico. La cita solo se puede cancelar 6 horas antes de la cita , pasado ese tiempo no se puede reprogamar| QA / Tester |
 | Prototipo | Interfaz donde el paciente pueda ver sus citas programadas y seleccionar la opción **Cancelar Cita**. | Diseñador UX/UI |
 | Notas Técnicas | Actualizar la base de datos al cancelar la cita y liberar el horario correspondiente del médico en el sistema. | Desarrollador Backend |
 | Criterio | La historia debe cumplir con el modelo INVEST. | Product Owner |
@@ -103,6 +103,23 @@
 
 ---
 # UH-07 Reschedule Appointment
+
+
+| HU007 | Reprogramar Cita Médica | Responsable |
+|------|--------------------------|-------------|
+| Elemento | Historia de Usuario: Como paciente quiero reprogramar una cita médica para cambiar la fecha u hora cuando no pueda asistir en el horario inicialmente agendado. | Product Owner |
+| Usuario | Paciente | Analista de Requerimientos |
+| Criterios de Aceptación | El sistema debe permitir al paciente seleccionar una cita existente y elegir una nueva fecha u hora disponible del médico. El sistema debe actualizar la cita en la base de datos. La cita solo se puede reprogramar 6 horas antes de la cita pasado ese tiempo no se puede reprogamar.| QA / Tester |
+| Prototipo | Interfaz donde el paciente pueda ver sus citas programadas, seleccionar una cita y elegir una nueva fecha y hora disponible. | Diseñador UX/UI |
+| Notas Técnicas | Actualizar la base de datos al cambiar la cita, verificar disponibilidad del médico y evitar conflictos de horario. | Desarrollador Backend |
+| Criterio | La historia debe cumplir con el modelo INVEST. | Product Owner |
+| Independiente | Puede desarrollarse sin depender de otras funcionalidades del sistema. | Equipo Scrum |
+| Negociable | Las reglas de reprogramación pueden ajustarse según las políticas del sistema. | Product Owner |
+| Valiosa | Permite a los pacientes cambiar sus citas sin tener que cancelarlas y crear una nueva. | Cliente / Usuario |
+| Estimable | El equipo puede estimar el esfuerzo necesario para su desarrollo. | Scrum Master |
+| Pequeña | La funcionalidad se limita al cambio de fecha u hora de una cita existente. | Equipo de Desarrollo |
+| Comprobable | Se puede verificar mediante pruebas donde un paciente reprograma una cita y el sistema actualiza el horario correctamente. | QA / Tester |
+
 ---
 # UH-08 Reminder Notification
 ---

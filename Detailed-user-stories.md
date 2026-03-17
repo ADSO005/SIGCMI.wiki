@@ -66,6 +66,7 @@
 | Comprobable | Se puede verificar agregando, modificando y eliminando horarios disponibles en el sistema. | QA / Tester |
 ---
 # UH-05 Schedule Appointment
+
 ---
 # UH-06 Cancel Appointment
 ---

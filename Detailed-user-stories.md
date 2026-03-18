@@ -14,6 +14,8 @@
 | Estimable | Se puede estimar el esfuerzo de desarrollo por el equipo. | Scrum Master |
 | Pequeña | La funcionalidad está limitada al registro y autenticación del paciente. | Equipo de Desarrollo |
 | Comprobable | Se puede verificar mediante pruebas de registro, inicio de sesión y recuperación de contraseña. | QA / Tester |
+| Mockup||
+| Autor||
 ---
 # UH-02 Physician Registration
 
@@ -31,6 +33,8 @@
 | Estimable | El equipo puede estimar el esfuerzo de desarrollo. | Scrum Master |
 | Pequeña | La funcionalidad se limita al registro de médicos por parte del administrador. | Equipo de Desarrollo |
 | Comprobable | Se valida mediante pruebas en las que un administrador registra a un médico y el médico puede iniciar sesión. | QA / Tester |
+| Mockup||
+| Autor||
 ---
 # UH-03 Secure Login
 | HU003 | Inicio de Sesión Seguro | Responsable |
@@ -47,6 +51,8 @@
 | Estimable | El equipo puede estimar el tiempo necesario para su desarrollo. | Scrum Master |
 | Pequeña | La funcionalidad se limita al proceso de autenticación del usuario. | Equipo de Desarrollo |
 | Comprobable | Se puede verificar mediante pruebas de inicio de sesión correcto e incorrecto. | QA / Tester |
+| Mockup||
+| Autor||
 ---
 # UH-04 Availability Management
 
@@ -64,6 +70,8 @@
 | Estimable | El equipo puede estimar el esfuerzo de desarrollo. | Scrum Master |
 | Pequeña | La funcionalidad se limita a la gestión de horarios disponibles del médico. | Equipo de Desarrollo |
 | Comprobable | Se puede verificar agregando, modificando y eliminando horarios disponibles en el sistema. | QA / Tester |
+| Mockup||
+| Autor||
 ---
 # UH-05 Schedule Appointment
 
@@ -81,6 +89,8 @@
 | Estimable | El equipo puede estimar el esfuerzo necesario para su desarrollo. | Scrum Master |
 | Pequeña | La funcionalidad se limita al proceso de agendamiento de citas médicas. | Equipo de Desarrollo |
 | Comprobable | Se puede verificar realizando pruebas donde un paciente agenda una cita correctamente en el sistema. | QA / Tester |
+| Mockup||
+| Autor||
 
 ---
 # UH-06 Cancel Appointment
@@ -100,6 +110,8 @@
 | Estimable | El equipo puede estimar el esfuerzo necesario para su desarrollo. | Scrum Master |
 | Pequeña | La funcionalidad se limita a cancelar citas programadas en el sistema. | Equipo de Desarrollo |
 | Comprobable | Se puede verificar mediante pruebas donde un paciente cancela una cita y el sistema actualiza la disponibilidad. | QA / Tester |
+| Mockup||
+| Autor||
 
 ---
 # UH-07 Reschedule Appointment
@@ -119,6 +131,8 @@
 | Estimable | El equipo puede estimar el esfuerzo necesario para su desarrollo. | Scrum Master |
 | Pequeña | La funcionalidad se limita al cambio de fecha u hora de una cita existente. | Equipo de Desarrollo |
 | Comprobable | Se puede verificar mediante pruebas donde un paciente reprograma una cita y el sistema actualiza el horario correctamente. | QA / Tester |
+| Mockup||
+| Autor||
 
 ---
 # UH-08 Reminder Notification
@@ -137,6 +151,8 @@
 | Estimable | El equipo puede estimar el esfuerzo necesario para su desarrollo. | Scrum Master |
 | Pequeña | La funcionalidad se limita al envío de recordatorios de citas. | Equipo de Desarrollo |
 | Comprobable | Se puede verificar mediante pruebas donde el sistema envía un recordatorio antes de la cita programada. | QA / Tester |
+| Mockup||
+| Autor||
 
 ---
 # UH-09 Medical History
@@ -156,6 +172,8 @@
 | Estimable | El equipo puede estimar el esfuerzo necesario para su desarrollo. | Scrum Master |
 | Pequeña | La funcionalidad se limita a la gestión del historial médico de los pacientes. | Equipo de Desarrollo |
 | Comprobable | Se puede verificar mediante pruebas donde el médico registra y consulta información del historial médico. | QA / Tester |
+| Mockup||
+| Autor||
 
 ---
 # UH-10 Administrative Panel

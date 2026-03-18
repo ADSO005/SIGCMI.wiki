@@ -21,20 +21,21 @@ To develop a robust and scalable web-based system that allows for the efficient 
 
 The system will allow:
 
-- User registration and login.
+- User registration and secure authentication.
 
-- Role management (Patient, Physician, Administrator).
+- Role-based access control (Patient, Physician, Administrator).
 
-- Scheduling and cancellation of medical appointments.
+- Scheduling, cancellation, and rescheduling of medical appointments.
 
-- Viewing of appointment history.
+- Viewing and management of appointment history.
 
-- Management of users and medical specialties.
+- Administration of users and medical specialties.
 
-- Implementation using a 3-tier architecture.
+- Appointment requests and notifications via WhatsApp integration.
 
-- Complete documentation using UML and ER diagrams.
+- Implementation using a 3-tier architecture (Frontend, Backend, Database).
 
+- Complete system documentation using UML diagrams and Entity-Relationship models.
 ---
 
 ## 💻 Technologies Used
@@ -87,6 +88,8 @@ Git Flow is used for version control and Pull Requests with mandatory review.
 
 - 🎨 Figma:
 (nothing link)
+
+- Draw.io <a href="https://app.diagrams.net/#G1rmyIquD1sdKdWH7GGbQk90bE6j9NX3nd#%7B%22pageId%22%3A%22FpRbPbaUw15K87eokoMX%22%7D">Mockup Movil</a>
 
 - 📊<a href="https://github.com/orgs/ADSO005/projects/4">Project Board</a> 
 

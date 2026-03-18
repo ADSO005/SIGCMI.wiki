@@ -62,8 +62,6 @@ The system will allow:
 The project is developed using the **Scrum** methodology, organizing the work into Sprints:
 
 - 🟢 Sprint 0 – Design and Modeling
-- 🔐 Sprint 1 – Authentication
-- 📅 Sprint 2 – Appointment Management
 
 Git Flow is used for version control and Pull Requests with mandatory review.
 

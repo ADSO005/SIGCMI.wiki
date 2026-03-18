@@ -72,11 +72,11 @@ Git Flow is used for version control and Pull Requests with mandatory review.
 
 |Name |Email |Number Phone |Roles |User|
 |---------------------|----------------------------|-------------|-----------|-----------|
-|Juan Esteban Montoya |montoyajuanes11@gmail.com |3137498332 |Full-stack |<a href="https://github.com/DeltaG8109">@DeltaG8109</a>|
-|Santiago Galindo |hernnadezsantiago.00@gmail.com |3105212658 |Back-end |<a href="https://github.com/SANTIAGO-HERNANDEZ-1089">@SANTIAGO-HERNANDEZ-1089</a>|
-|Cristians Marmolejo |CFMR25886781@soy.sena.edu.co |3046184021 |Back-end |<a href="https://github.com/CristiansMarmolejo2412">@CristiansMarmolejo2412</a>|
-|Karen Yulieth Herrera|herrerayulieth254@gmail.com |3132369317 |Analyst/Fronted|<a href="https://github.com/herrerayulieth254-star">@herrerayulieth254-star</a>|
-|Karen Daniela Tamayo |kdaniela0731@gmail.com |3174035244 |Full-stack |<a href="https://github.com/kdaniela0731-droid">@kdaniela0731-droid</a>|
+|Juan Esteban Montoya |montoyajuanes11@gmail.com |3137498332 |Full-stack |<a href="https://github.com/DeltaG8109" style="text-decoration: none;">@DeltaG8109</a>|
+|Santiago Galindo |hernnadezsantiago.00@gmail.com |3105212658 |Back-end |<a href="https://github.com/SANTIAGO-HERNANDEZ-1089" style="text-decoration: none;">@SANTIAGO-HERNANDEZ-1089</a>|
+|Cristians Marmolejo |CFMR25886781@soy.sena.edu.co |3046184021 |Back-end |<a href="https://github.com/CristiansMarmolejo2412" style="text-decoration: none;">@CristiansMarmolejo2412</a>|
+|Karen Yulieth Herrera|herrerayulieth254@gmail.com |3132369317 |Analyst/Fronted|<a href="https://github.com/herrerayulieth254-star" style="text-decoration: none;">@herrerayulieth254-star</a>|
+|Karen Daniela Tamayo |kdaniela0731@gmail.com |3174035244 |Full-stack |<a href="https://github.com/kdaniela0731-droid" style="text-decoration: none;">@kdaniela0731-droid</a>|
 
 
 ---

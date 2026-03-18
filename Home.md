@@ -70,13 +70,14 @@ Git Flow is used for version control and Pull Requests with mandatory review.
 
 ## 👥 Members and Roles
 
-|Name |Email |Number Phone |Roles |
-|---------------------|----------------------------|-------------|-----------|
-|Juan Esteban Montoya |montoyajuanes11@gmail.com |3137498332 |Full-stack |
-|Santiago Galindo |hernnadezsantiago.00@gmail.com |3105212658 |Back-end |
-|Cristians Marmolejo |CFMR25886781@soy.sena.edu.co |3046184021 |Back-end |
-|Karen Yulieth Herrera|herrerayulieth254@gmail.com |3132369317 |Analyst |
-|Karen Daniela Tamayo |kdaniela0731@gmail.com |3174035244 |Full-stack |
+|Name |Email |Number Phone |Roles |User|
+|---------------------|----------------------------|-------------|-----------|-----------|
+|Juan Esteban Montoya |montoyajuanes11@gmail.com |3137498332 |Full-stack |<a href="https://github.com/DeltaG8109">@DeltaG8109</a>|
+|Santiago Galindo |hernnadezsantiago.00@gmail.com |3105212658 |Back-end |@SANTIAGO-HERNANDEZ-1089|
+|Cristians Marmolejo |CFMR25886781@soy.sena.edu.co |3046184021 |Back-end |@CristiansMarmolejo2412|
+|Karen Yulieth Herrera|herrerayulieth254@gmail.com |3132369317 |Analyst/Fronted|@herrerayulieth254-star|
+|Karen Daniela Tamayo |kdaniela0731@gmail.com |3174035244 |Full-stack |@kdaniela0731-droid|
+
 
 ---
 

@@ -14,9 +14,11 @@
 | Estimable | Se puede estimar el esfuerzo de desarrollo por el equipo. | Scrum Master |
 | Pequeña | La funcionalidad está limitada al registro y autenticación del paciente. | Equipo de Desarrollo |
 | Comprobable | Se puede verificar mediante pruebas de registro, inicio de sesión y recuperación de contraseña. | QA / Tester |
-| Mockup||
-| Autor||
----
+| Mockup |  |
+| Autor |  |
+
+<br><br><br><br><br><br><br><br><br>
+
 # UH-02 Physician Registration
 
 | HU002 | Registro de Médico por Administrador | Responsable |
@@ -24,7 +26,7 @@
 | Elemento | Historia de Usuario: Como administrador quiero registrar médicos en el sistema para que puedan acceder y gestionar sus pacientes. | Product Owner |
 | Usuario | Administrador del sistema | Analista de Requerimientos |
 | Criterios de Aceptación | El sistema debe permitir al administrador registrar nombres, apellidos, especialidad, número de licencia, ciudad, departamento, correo del médico y generar o asignar una contraseña. El sistema debe validar que la licencia y correo no estén registrados. | QA / Tester |
-| Prototipo | Formulario con campos: egistrar nombres, apellidos, especialidad, número de licencia, ciudad, departamento, correo del médico y generar o asignar una contraseña. | Diseñador UX/UI |
+| Prototipo | Formulario con campos: registrar nombres, apellidos, especialidad, número de licencia, ciudad, departamento, correo del médico y generar o asignar una contraseña. | Diseñador UX/UI |
 | Notas Técnicas | Validación de licencia, almacenamiento seguro, generación automática de contraseña o envío al correo del médico, permisos especiales solo para administradores. | Desarrollador Backend |
 | Criterio | La historia debe cumplir con el modelo INVEST. | Product Owner |
 | Independiente | Puede desarrollarse sin depender de otras funcionalidades. | Equipo Scrum |
@@ -33,9 +35,12 @@
 | Estimable | El equipo puede estimar el esfuerzo de desarrollo. | Scrum Master |
 | Pequeña | La funcionalidad se limita al registro de médicos por parte del administrador. | Equipo de Desarrollo |
 | Comprobable | Se valida mediante pruebas en las que un administrador registra a un médico y el médico puede iniciar sesión. | QA / Tester |
-| Mockup||
-| Autor||
----
+| Mockup |  |
+| Autor |  |
+
+<br><br><br><br><br><br><br><br><br>
+
+
 # UH-03 Secure Login
 | HU003 | Inicio de Sesión Seguro | Responsable |
 |------|-------------------------|-------------|
@@ -53,7 +58,9 @@
 | Comprobable | Se puede verificar mediante pruebas de inicio de sesión correcto e incorrecto. | QA / Tester |
 | Mockup||
 | Autor||
----
+
+<br><br><br><br><br><br><br><br><br>
+
 # UH-04 Availability Management
 
 | HU004 | Gestión de Disponibilidad de Médicos | Responsable |
@@ -72,7 +79,9 @@
 | Comprobable | Se puede verificar agregando, modificando y eliminando horarios disponibles en el sistema. | QA / Tester |
 | Mockup||
 | Autor||
----
+
+<br><br><br><br><br><br><br><br><br>
+
 # UH-05 Schedule Appointment
 
 | HU005 | Agendar Cita Médica | Responsable |
@@ -92,9 +101,9 @@
 | Mockup||
 | Autor||
 
----
-# UH-06 Cancel Appointment
+<br><br><br><br><br><br><br><br><br>
 
+# UH-06 Cancel Appointment
 
 | HU006 | Cancelar Cita Médica | Responsable |
 |------|----------------------|-------------|
@@ -113,9 +122,9 @@
 | Mockup||
 | Autor||
 
----
-# UH-07 Reschedule Appointment
+<br><br><br><br><br><br><br><br><br>
 
+# UH-07 Reschedule Appointment
 
 | HU007 | Reprogramar Cita Médica | Responsable |
 |------|--------------------------|-------------|
@@ -134,7 +143,8 @@
 | Mockup||
 | Autor||
 
----
+<br><br><br><br><br><br><br><br><br>
+
 # UH-08 Reminder Notification
 
 | HU008 | Notificación de Recordatorio de Cita | Responsable |
@@ -154,9 +164,9 @@
 | Mockup||
 | Autor||
 
----
-# UH-09 Medical History
+<br><br><br><br><br><br><br><br><br>
 
+# UH-09 Medical History
 
 | HU009 | Gestión de Historial Médico | Responsable |
 |------|------------------------------|-------------|
@@ -175,8 +185,12 @@
 | Mockup||
 | Autor||
 
----
+<br><br><br><br><br><br><br><br><br>
+
 # UH-10 Administrative Panel
----
+
+<br><br><br><br><br><br><br><br><br>
+
 # UH-11 Specialty Management
----
+
+<br><br><br><br><br><br><br><br><br>

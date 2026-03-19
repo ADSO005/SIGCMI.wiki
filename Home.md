@@ -1,6 +1,15 @@
 # 🏥 SIGCMI
 ## Integrated Medical Appointment Management System
 
+# 📚 Historias de Usuario
+
+Bienvenido a la documentación del sistema.
+
+## 📌 Lista de Historias
+
+- [[UH-01 Patient Registration]]
+- [[UH-02 Physician Registration]]
+
 ---
 
 ## 📌 System Description

@@ -10,7 +10,7 @@
 
 ## 📊 2. UML Diagrams & Modeling
 📌 Modelado del sistema y diseño técnico  
-- 🏗️ [Arquitectura](Architecture-Diagram)
+- 🏗️ [Arquitectura]([🏗 2. Architecture Diagram](https://github.com/ADSO005/SIGCMI/wiki/2.-UML-Diagrams-and-Modeling#-2-architecture-diagram))
 - 🧩 [Componentes](Component-Diagram)
 - 📦 [Clases](Class-Diagram)
 - 🔄 [Secuencia](Sequence-Diagram)

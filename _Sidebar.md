@@ -53,7 +53,7 @@
 ## 📚 8. User Stories
 
 ### ✨ Resumen
-- 📌 [Short User Stories](https://github.com/ADSO005/SIGCMI/wiki/8.-Short-user-stories)
+### 📌 [Short User Stories](https://github.com/ADSO005/SIGCMI/wiki/8.-Short-user-stories)
 - 🔵 [USER STORIES – PATIENT](https://github.com/ADSO005/SIGCMI/wiki/8.-Short-user-stories#-user-stories--patient)
 - 🔴 [USER STORIES – Doctor](https://github.com/ADSO005/SIGCMI/wiki/8.-Short-user-stories#-user-stories--doctor)
 - ⚫ [USER STORIES – ADMINISTRATOR](https://github.com/ADSO005/SIGCMI/wiki/8.-Short-user-stories#-user-stories--administrator)

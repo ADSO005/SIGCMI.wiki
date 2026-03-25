@@ -21,7 +21,8 @@
 ---
 
 ## 🎨 3. User Interface (UI/UX)
-📌 Visual design and user experience- 🖥️ [UI/UX](https://github.com/ADSO005/SIGCMI/wiki/3.-User-interface--design-(UI-%7C-UX)#-3-user-interface-design-uiux)
+📌 Visual design and user experience
+- 🖥️ [UI/UX](https://github.com/ADSO005/SIGCMI/wiki/3.-User-interface--design-(UI-%7C-UX)#-3-user-interface-design-uiux)
 
 ---
 

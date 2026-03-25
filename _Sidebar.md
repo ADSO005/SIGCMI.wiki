@@ -4,7 +4,7 @@
 
 ## 🧾 1. Requirements
 📌 Especificación de requerimientos del sistema  
-- 🔹 [Requirements](1.Requirements)
+- 🔹 [Requirements](1._Requirements)
 
 ---
 

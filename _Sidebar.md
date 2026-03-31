@@ -4,7 +4,7 @@
 
 ## 🧾 1. Requirements
 📌 System requirements specification  
-- 🔹 [Requirements](1.%20Requirements)
+- [Requirements](1.%20Requirements)
 
 ---
 

@@ -84,9 +84,9 @@ Git Flow is used for version control and Pull Requests with mandatory review.
 - 📂 <a href="https://github.com/ADSO005/SIGCMI">Repository</a>
 
 - 🎨 Figma:
-(nothing link)
 
-- Draw.io <a href="https://app.diagrams.net/#G1rmyIquD1sdKdWH7GGbQk90bE6j9NX3nd#%7B%22pageId%22%3A%22FpRbPbaUw15K87eokoMX%22%7D">Mockup Movil</a>
+- [Figma Basado](https://www.figma.com/make/9RHYNc6bRww50hgN1IZB5S/SIGCMI?p=f&t=AwaI8GhZvULBt1LQ-0&preview-route=%2Flogin)
+- [Mockups Mobile](https://www.figma.com/design/qktdx9tseDBbUYzJdUoJVX/Untitled?node-id=0-1&t=O96uTdInMfZBohbj-1)
 
 - 📊<a href="https://github.com/orgs/ADSO005/projects/4">Project Board</a> 
 

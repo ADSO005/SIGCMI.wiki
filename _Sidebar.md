@@ -57,5 +57,5 @@
 - 🔵 [USER STORIES – PATIENT](https://github.com/ADSO005/SIGCMI/wiki/8.-Short-user-stories#-user-stories--patient)
 - 🔴 [USER STORIES – Doctor](https://github.com/ADSO005/SIGCMI/wiki/8.-Short-user-stories#-user-stories--doctor)
 - ⚫ [USER STORIES – ADMINISTRATOR](https://github.com/ADSO005/SIGCMI/wiki/8.-Short-user-stories#-user-stories--administrator)
-- 🟢 [USER STORIES (WHATSAPP)](https://github.com/ADSO005/SIGCMI/wiki/8.-Short-user-stories#-user-stories-whatsapp)
+
 

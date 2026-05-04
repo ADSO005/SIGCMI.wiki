@@ -40,13 +40,13 @@ The system will allow:
 ## 💻 Technologies Used
 
 **Frontend:** 
-- (React / Angular)
+- (React )
 
 **Backend:** 
-- REST API (Node.js / Python)
+- REST API (Node.js )
 
 **Database:** 
-- PostgreSQL
+- MySQL
 
 **Tools:** 
 - Git & GitHub 

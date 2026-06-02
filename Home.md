@@ -62,8 +62,6 @@ The project is developed using the **Scrum** methodology, organizing the work in
 
 - 🟢 Sprint 0 – Design and Modeling
 
-Git Flow is used for version control and Pull Requests with mandatory review.
-
 ---
 
 ## 👥 Members and Roles

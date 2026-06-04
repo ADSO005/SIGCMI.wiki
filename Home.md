@@ -51,7 +51,6 @@ The system will allow:
 **Tools:** 
 - Git & GitHub 
 - Figma 
-- GitHub Projects 
 - Scrum Methodology
 
 ---

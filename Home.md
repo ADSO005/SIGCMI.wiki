@@ -41,10 +41,10 @@ The system will allow:
 ## 💻 Technologies Used
 
 **Frontend:** 
-- (Pug, Tailwind CSS)
+- Pug, Tailwind CSS
 
 **Backend:** 
-- REST API (Node.js, Express.js )
+- Node.js, Express.js 
 
 **Database:** 
 - MySQL

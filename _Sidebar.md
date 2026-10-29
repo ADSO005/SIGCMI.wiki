@@ -20,19 +20,7 @@
 
 ---
 
-## 📈 6. Project Management
-📌 Project management and methodology  
-- 👥 [Project Management](https://github.com/ADSO005/SIGCMI/wiki/6.-Project-Management#-6-project-management)
-
----
-
-## 📦 7. Deliverables
-📌 Final project deliverables  
-- 📁 [Deliverables](https://github.com/ADSO005/SIGCMI/wiki/7.-Deliverables#-7-deliverables)
-
----
-
-## 📚 8. User Stories
+## 📚 3. User Stories
 
 ### ✨ Summary
 ### 📌 [Short User Stories](https://github.com/ADSO005/SIGCMI/wiki/8.-Short-user-stories)
